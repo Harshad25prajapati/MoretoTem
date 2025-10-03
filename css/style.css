@@ -1,0 +1,751 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Teko", sans-serif;
+}
+
+.Nevbar-start{
+    background-color: #F8F8F8;
+    height: 400px;
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .logo img{
+    margin-top: 30px;
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .logo {
+    display: flex;
+    justify-content: end;
+    margin-left: 85px;
+}
+
+
+.Nevbar-start .nevbar-sec .navbar-det .menu{
+  display: flex;
+  align-items: start;  
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .menu ul{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    font-size: 16px;
+    justify-content: center;
+    letter-spacing: 1px;
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .menu ul .home{
+    color: #8FDBE1;
+}
+
+
+.Nevbar-start .nevbar-sec .navbar-det .worker {
+    margin-top: 38px;
+    text-align: end;
+    color:#2A878F;
+    font-weight: 600;
+    padding-right: 30px;
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .worker span{
+    font-family: "Inter", sans-serif;
+    font-family: 12px;
+
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .Employers{
+    margin-top: 37px;
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .Employers span{
+   color:#2A878F; 
+     font-family: "Inter", sans-serif;
+      font-weight: 600;
+      border: 1px solid #2A878F;
+      padding: 10px 20px;
+      border-radius: 20px;
+      transition: 0.10s;
+}
+
+.Nevbar-start .nevbar-sec .navbar-det .Employers span:hover{
+    background-color: #6FFFE9;
+    color: #2A878F;
+    cursor: pointer;
+
+}
+
+.Nevbar-start .nevbar-sec .hero-img img{
+ width: 578px;
+ height: 479px;
+ margin-top: 67px;
+}
+
+.Nevbar-start .nevbar-sec .hero-det h1{
+font-size: 80px;
+width: 874px;
+margin-top: 51px;
+font-weight: 400;
+}
+
+
+.Nevbar-start .nevbar-sec .hero-det h1 span{
+    color: #2A878F;
+    font-weight: 400;
+}
+
+
+.Nevbar-start .nevbar-sec .hero-det .btn{
+   font-family: "Inter", sans-serif; 
+   background-color:#6FFFE9;
+   font-weight: 700;
+   font-size: 14px;
+   border-radius: 20px;
+   padding: 10px 20px;
+}
+
+.Nevbar-start .nevbar-sec .hero-det .btn:hover{
+    background-color: #2A878F;
+    color: white;
+}
+
+
+.Nevbar-start .nevbar-sec .hero-det p{
+   font-family: "Inter", sans-serif; 
+   width: 83%; 
+   margin-top: 90px;
+   line-height: 34px;
+   font-weight: 400;
+}
+
+
+.about-sec .about-start .about-det .about-first{
+    background-color: #2A878F;
+    margin-top: 261px;
+    padding-right: 60px; 
+    width: 30%;
+  
+}
+
+.about-sec .about-start .about-det .about-first h1{
+    font-size: 70px;
+    color: #91E2E9;
+    margin-top: 20px;
+    font-weight: 400;
+  
+}
+
+.about-sec .about-start .about-det .about-first h4{
+     color: #91E2E9;
+     font-size: 40px;
+     font-weight: 400;
+}
+
+.about-sec .about-start .about-det .about-first p{
+     font-family: "Inter", sans-serif;
+     font-weight: 12px;
+     color: #91E2E9; 
+}
+
+.about-sec .about-start .about-det {
+    gap: 30px;
+}
+
+
+.about-sec .about-start .about-det .about-second{
+    background-color: #1A3B3E;
+    margin-top: 261px;
+    padding-right: 60px;
+    width: 31%;
+    margin-left: 20px;
+  
+}
+
+.about-sec .about-start .about-det .about-second h1{
+    font-size: 70px;
+    color: #75B4BA;
+    margin-top: 20px;
+    font-weight: 400;
+  
+}
+
+.about-sec .about-start .about-det .about-second h4{
+     color: #75B4BA;
+     font-size: 40px;
+     font-weight: 400;
+}
+
+.about-sec .about-start .about-det .about-second p{
+     font-family: "Inter", sans-serif;
+     font-weight: 12px;
+     color: #75B4BA; 
+}
+
+
+.about-sec .about-start .about-det .about-third{
+    background-color: #6FFFE9;
+    margin-top: 261px;
+    padding-right: 60px;
+    margin-left: 20px;
+    width: 31%;
+  
+}
+
+.about-sec .about-start .about-det .about-third h1{
+    font-size: 70px;
+    color: #266158;
+    margin-top: 20px;
+    font-weight: 400;
+  
+}
+
+.about-sec .about-start .about-det .about-third h4{
+     color: #266158;
+     font-size: 40px;
+     font-weight: 400;
+}
+
+.about-sec .about-start .about-det .about-third p{
+     font-family: "Inter", sans-serif;
+     font-weight: 12px;
+     color: #266158; 
+}
+
+
+.employee-sec .employee-det{
+    background-color: #F8F8F8;
+    height: 250px;
+    margin-top: 46px;
+}
+
+
+.employee-sec .employee-det .employee-dep .employee-news h1{
+    text-align: center;
+    font-size: 80px;
+    font-weight: 400;
+    margin-top: 44px;
+}
+
+.employee-sec .employee-det .employee-dep .employee-news h6{
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    color: #B7B7B7;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+
+.employee-sec .employee-det .employee-dep .employee-news span{
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    background-color: #FFDF6F;
+    padding: 10px 20px;
+   font-weight: 700;
+   font-size: 14px;
+   border-radius: 20px;
+  margin-left: 520px;
+   
+}
+
+.employee-sec .employee-det .employee-dep .employee-news span:hover{
+    background-color: #ffd336;
+    cursor: pointer;
+}
+
+
+.worker-sec .worker-dep .worker-det .worker-img img{
+    margin-top: 50px;
+
+}
+
+.worker-sec .worker-dep .worker-det .worker-img .work-first{
+    margin-left: 50px;
+}
+
+
+.worker-sec .worker-dep .worker-det  .worker-parts h4{
+margin-top: 77px;
+font-size: 40px;
+}
+
+.worker-sec .worker-dep .worker-det  .worker-parts {
+    padding: 0px;
+}
+
+.worker-sec .worker-dep .worker-det  .worker-parts p{
+     font-family: "Inter", sans-serif;
+     line-height: 24px; 
+     margin-top: 37px;
+     margin-bottom: 35px;
+}
+
+.worker-sec .worker-dep .worker-det  .worker-parts span{
+   font-family: "Inter", sans-serif; 
+   background-color:#6FFFE9;
+   font-weight: 600;
+   font-size: 14px;
+   border-radius: 30px;
+   padding: 15px 25px;
+  
+}
+
+.worker-sec .worker-dep .worker-det  .worker-parts span:hover{
+    background-color: #2A878F;
+    color: white;
+    cursor: pointer;
+}
+
+
+.work-sec .work-dep .work-det .how-work h5 {
+margin-top: 76px;
+font-size: 40px;
+margin-bottom: 50px;
+}
+
+
+.work-sec .work-dep .work-chat .work-line span{
+ background-color: #2A878F;
+ padding:  15px 35px;
+ color: white;
+ font-weight: 400;
+ font-size: 35px;
+ border-radius: 100%;
+ line-height: 100%;
+ 
+}
+
+.work-sec .work-dep .work-chat .work-line .work-first{
+    margin-top: 70px;
+}
+
+.work-sec .work-dep .work-chat .work-line .work-first .working{
+    margin-top: 50px;
+}
+
+
+.work-sec .work-dep .work-chat .work-line h5{
+  font-family: "Teko", sans-serif;
+  margin-top: 50px;
+  font-size: 40px;
+  color: #2A878F;
+  font-weight: 400;
+
+}
+
+
+.work-sec .work-dep .work-chat .work-line p{
+    font-family: "Inter", sans-serif;
+    line-height: 24px; 
+    font-weight: 400; 
+    font-size: 14px; 
+}
+
+
+
+.work-sec .work-dep .work-chat .work-line-second span{
+ background-color: #2A878F;
+ padding:  15px 35px;
+ color: white;
+ font-weight: 400;
+ font-size: 35px;
+ border-radius: 100%;
+ line-height: 100%;
+ 
+}
+
+.work-sec .work-dep .work-chat .work-line-second h5{
+  font-family: "Teko", sans-serif;
+  margin-top: 50px;
+  font-size: 40px;
+  color: #2A878F;
+  font-weight: 400;
+
+}
+
+
+.work-sec .work-dep .work-chat .work-line-second p{
+    font-family: "Inter", sans-serif;
+    line-height: 24px; 
+    font-weight: 400; 
+    font-size: 14px; 
+}
+
+
+.work-sec .work-dep .work-chat .work-line-second span{
+ background-color: #2A878F;
+ padding:  15px 35px;
+ color: white;
+ font-weight: 400;
+ font-size: 35px;
+ border-radius: 100%;
+ line-height: 100%;
+ 
+}
+
+.work-sec .work-dep .work-chat .work-line-second{
+    margin-top: 325px;
+  
+}
+
+
+.work-sec .work-dep .work-chat .work-line-second h5{
+  font-family: "Teko", sans-serif;
+  margin-top: 50px;
+  font-size: 40px;
+  color: #2A878F;
+  font-weight: 400;
+
+}
+
+
+.work-sec .work-dep .work-chat .work-line-second p{
+    font-family: "Inter", sans-serif;
+    line-height: 24px; 
+    font-weight: 400; 
+    font-size: 14px; 
+}
+
+.work-sec .work-dep .work-chat .work-line-second .work-seconds{
+    margin-top: 100px;
+}
+
+
+.work-sec .work-dep .work-chat .work-line{
+    margin-bottom: 60px;   
+}
+
+.work-sec .work-dep .work-chat{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.work-sec .work-dep{
+    border-bottom: 1px solid black ;
+    
+}
+
+
+.candidate-sec .candidate-part{
+    background-color: #112729;
+    height: 225px;
+    margin-top: 50px;
+    width: 1320px;
+}
+
+
+.candidate-sec .candidate-part .candidate-det img{
+    margin-top: 50px;
+    text-align: center;
+    margin-left: 180px;
+}
+
+.candidate-sec .candidate-part .candidate-det h5{
+    font-size: 28px;
+    color: white;
+    margin-top: 25px;
+    text-align: center;
+}
+
+
+.last-sec .last-part .last-dep .last-det h5{
+    margin-top: 56px;
+    font-size: 40px;
+    color: #141414;
+}
+
+
+.last-sec .last-part .last-dep .year{
+    display: flex;
+    margin-top: 64px;
+    justify-content: end;
+ 
+}
+
+
+.last-sec .last-part .last-dep .year h5{
+    margin-top: 10px;
+     font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    margin-right: 10px;
+
+}
+
+
+.last-sec .last-part .last-dep .year h6{
+ font-size: 16px;
+  font-family: "Inter", sans-serif;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+
+.last-sec .last-part .subs .sub-one{
+    border: 1px solid #DDE0E8;
+    margin-top: 40px;
+    padding-right: 20px;
+    padding-bottom: 20px; 
+}
+
+.last-sec .last-part .subs .sub-one h6{
+    font-size: 18px;
+     font-family: "Inter", sans-serif;
+     margin-top: 42px;
+     margin-left: 40px;
+}
+
+.last-sec .last-part .subs .sub-one h6 span{
+    color: #112729;
+     font-family: "Inter", sans-serif;
+     font-weight: 700;
+
+}
+
+.last-sec .last-part .subs .sub-one h4{
+    font-size: 80px;
+    font-weight: 400;
+    margin-left: 35px;
+}
+
+.last-sec .last-part .subs .sub-one{
+    height: 520px;
+    width: 400px;
+}
+
+.last-sec .last-part .subs .sub-one h5{
+    margin-top: 20px;
+     font-family: "Inter", sans-serif;
+     font-size: 14px;
+     margin-left: 40px;
+     border-bottom: 1px solid #DDE0E8;
+     padding-bottom: 28px;
+     
+}
+
+.last-sec .last-part .subs .sub-one h5 img{
+    margin-right: 25px;
+}
+
+.last-sec .last-part .subs .sub-one .con-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.last-sec .last-part .subs{
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.last-sec .last-part .subs .sub-one .Contact{
+   background-color: #1A3B3E;
+   color: white;
+   font-family: "Inter", sans-serif;
+   border-radius: 50px;
+   padding: 20px 100px;
+   font-size: 16px;
+}
+
+.last-sec .last-part .subs .sub-one .Contact:hover{
+    background-color: #2A878F;
+    cursor: pointer;
+}
+
+.last-sec .last-part .subs .sub-two{
+   background-color: #112729;
+    margin-top: 40px;
+    padding-right: 20px;
+    color: white;
+  
+}
+
+.last-sec .last-part .subs .sub-two i{
+ font-size: 21px;
+}
+
+.last-sec .last-part .subs .sub-two .icon{
+  display: flex;
+  align-items: center;
+}
+
+.last-sec .last-part .subs .sub-two{
+    height: 645px;
+    width: 400px;
+}
+
+
+.last-sec .last-part .subs .sub-two .img{
+    color: white;
+}
+
+.last-sec .last-part .subs .sub-two h6{
+    font-size: 18px;
+     font-family: "Inter", sans-serif;
+     margin-top: 42px;
+     margin-left: 40px;
+}
+
+.last-sec .last-part .subs .sub-two h6 span{
+    color:white;
+     font-family: "Inter", sans-serif;
+     font-weight: 700;
+
+}
+
+.last-sec .last-part .subs .sub-two h4{
+    font-size: 80px;
+    font-weight: 400;
+    margin-left: 35px;
+}
+
+.last-sec .last-part .subs .sub-two h5{
+    margin-top: 20px;
+     font-family: "Inter", sans-serif;
+     font-size: 14px;
+     margin-left: 15px;
+     border-bottom: 1px solid #DDE0E8;
+     padding-bottom: 28px;
+     text-align: start;
+     
+}
+
+.last-sec .last-part .subs .sub-two .icon{
+display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 40px; 
+}
+
+.last-sec .last-part .subs .sub-two .icon i{
+    font-size: 21px;
+ margin-bottom: 15px; 
+}
+
+.last-sec .last-part .subs .sub-two h5 img{
+    margin-right: 25px;
+}
+
+.last-sec .last-part .subs .sub-two .con-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+
+.last-sec .last-part .subs .sub-two .Contact{
+   background-color:white;
+   color: #1A3B3E;
+   font-weight: 600;
+   font-family: "Inter", sans-serif;
+   border-radius: 50px;
+   padding: 20px 100px;
+   font-size: 16px;
+}
+
+.last-sec .last-part .subs .sub-two .Contact:hover{
+    background-color: #2A878F;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+
+
+.last-sec .last-part .subs .sub-three{
+  border: 1px solid #DDE0E8;
+    margin-top: 40px;
+    padding-right: 20px;
+    padding-bottom: 20px; 
+  
+}
+
+.last-sec .last-part .subs .sub-three i{
+ font-size: 21px;
+ margin-bottom: 15px;
+}
+
+.last-sec .last-part .subs .sub-three .icon{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 40px;
+
+}
+
+.last-sec .last-part .subs .sub-three{
+    height: 650px;
+    width: 400px;
+}
+
+
+.last-sec .last-part .subs .sub-three .img{
+    color: white;
+}
+
+.last-sec .last-part .subs .sub-three h6{
+    font-size: 18px;
+     font-family: "Inter", sans-serif;
+     margin-top: 42px;
+     margin-left: 40px;
+}
+
+.last-sec .last-part .subs .sub-three h6 span{
+     color: #1A3B3E;
+     font-family: "Inter", sans-serif;
+     font-weight: 700;
+
+}
+
+.last-sec .last-part .subs .sub-three h4{
+    font-size: 80px;
+    font-weight: 400;
+    margin-left: 35px;
+}
+
+.last-sec .last-part .subs .sub-three h5{
+    margin-top: 20px;
+     font-family: "Inter", sans-serif;
+     font-size: 14px;
+     margin-left: 15px;
+     border-bottom: 1px solid #DDE0E8;
+     padding-bottom: 28px;
+     text-align: start;
+     
+}
+
+.last-sec .last-part .subs .sub-three h5 img{
+    margin-right: 25px;
+}
+
+.last-sec .last-part .subs .sub-three .con-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+
+.last-sec .last-part .subs .sub-three .Contact{
+   background-color: #1A3B3E;
+   color: white;
+   font-family: "Inter", sans-serif;
+   border-radius: 50px;
+   padding: 20px 100px;
+   font-size: 16px;
+}
+
+.last-sec .last-part .subs .sub-three .Contact:hover{
+    background-color: #2A878F;
+    cursor: pointer;
+}
+
+
+
+
+

@@ -1,0 +1,567 @@
+@media (max-width:1400px) {
+    .w-1320 {
+        width: 1320px;
+    }
+}
+
+
+
+@media (max-width:1200px) {
+    .w-1320 {
+        width: 1140px;
+    }
+
+    .Nevbar-start .nevbar-sec .navbar-det .logo {
+    margin-left: 95px;
+    }
+
+
+        .Nevbar-start .nevbar-sec .navbar-det .logo {
+        margin-left: 103px;
+        padding-right: 0px;
+    }
+
+    .Nevbar-start .nevbar-sec .navbar-det .menu {
+    padding-left: 0px;
+}
+
+ .Nevbar-start .nevbar-sec .navbar-det{
+    flex-wrap: nowrap;
+ }
+
+    .about-sec .about-start .about-det .about-first {
+        margin-top: 295px;
+
+    }
+
+    .about-sec .about-start .about-det .about-second {
+        margin-top: 295px;
+    }
+
+
+    .about-sec .about-start .about-det .about-third {
+        margin-top: 295px;
+
+    }
+
+    .about-sec .about-start .about-det {
+    gap: 17px;
+}
+
+
+
+    .employee-sec .employee-det .employee-dep .employee-news span {
+        margin-left: 430px;
+    }
+
+    .worker-sec .worker-dep .worker-det .worker-img img {
+        width: 550px;
+    }
+
+    .candidate-sec .candidate-part .candidate-det img {
+        margin-left: 155px;
+    }
+
+
+    .last-sec .last-part .last-dep .last-det h5 {
+        font-size: 34px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-img img {
+        width: 550px;
+    }
+
+
+    .work-sec .work-dep .work-chat .work-line p {
+        font-size: 12px;
+    }
+
+
+    .work-sec .work-dep .work-chat .work-line-second p {
+        font-size: 12px;
+    }
+
+    .Nevbar-start {
+        height: 420px;
+    }
+}
+
+
+@media(min-width:993px) and (max-width:1140px){
+    .w-1140{
+        width: 960px;
+    }
+
+    .Nevbar-start .nevbar-sec .hero-det h1 {
+    font-size: 70px;
+}
+
+
+    .Nevbar-start .nevbar-sec .hero-img img {
+        width: 450px;
+        height: 420px;
+    }
+
+    .Nevbar-start .nevbar-sec .hero-det p {
+    margin-top: 14px;
+   
+}
+
+.employee-sec .employee-det .employee-dep .employee-news span {
+        margin-left: 335px;
+    }
+
+        .worker-sec .worker-dep .worker-det .worker-img img {
+        width: 470px;
+        margin-top: 83px;
+    }
+
+        .candidate-sec .candidate-part .candidate-det img {
+        margin-left: 123px;
+    }
+
+        .last-sec .last-part .last-dep .last-det h5 {
+        font-size: 28px;
+    }
+}
+
+
+@media (max-width:992px) {
+    .w-1320 {
+        width: 960px;
+    }
+
+    .Nevbar-start {
+        width: 960px;
+
+    }
+
+    .Nevbar-start .nevbar-sec .navbar-det .menu ul {
+        gap: 40px;
+    }
+
+    .Nevbar-start .nevbar-sec .hero-img img {
+        width: 466px;
+        height: 400px;
+        margin-top: 67px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-det h1 {
+        font-size: 70px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-det p {
+
+        width: 95%;
+        margin-top: 16px;
+
+    }
+
+    .employee-sec .employee-det .employee-dep .employee-news span {
+        margin-left: 335px;
+    }
+
+
+    .worker-sec .worker-dep .worker-det .worker-img img {
+        width: 450px;
+    }
+
+    .worker-sec .worker-dep .worker-det .worker-parts h4 {
+        margin-top: 48px;
+        font-size: 30px;
+    }
+
+
+    .worker-sec .worker-dep .worker-det .worker-parts p {
+
+        margin-top: 0px;
+        margin-bottom: 25px;
+        font-size: 14px;
+    }
+
+
+    .worker-sec .worker-dep .worker-det .worker-parts span {
+        font-size: 12px;
+
+    }
+
+
+
+
+    .candidate-sec .candidate-part .candidate-det img {
+        margin-left: 122px;
+    }
+
+    .last-sec .last-part .last-dep .last-det h5 {
+        font-size: 28px;
+    }
+
+
+    .last-sec .last-part .last-dep .year {
+        margin-top: 52px;
+
+    }
+
+
+
+}
+
+
+
+
+@media (max-width:768px) {
+    .w-1320 {
+        width: 720px;
+    }
+
+    .Nevbar-start {
+        width: 765px;
+    }
+
+    .Nevbar-start .nevbar-sec .navbar-det .Employers {
+    padding-left: 0px;
+}
+
+    .Nevbar-start .nevbar-sec .hero-img img {
+        width: 345px;
+        height: 305px;
+        margin-top: 128px;
+    }
+
+    .Nevbar-start .nevbar-sec .hero-det h1 {
+        font-size: 53px;
+    }
+
+    .Nevbar-start .nevbar-sec .hero-det h1 {
+        font-size: 53px;
+        width: 403px;
+    }
+
+    .Nevbar-start .nevbar-sec .navbar-det .menu ul {
+        gap: 14px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .navbar-det .Employers span {
+        font-size: 12px;
+    }
+
+    .Nevbar-start .nevbar-sec .navbar-det .worker {
+        margin-top: 42px;
+        font-size: 12px;
+    }
+
+
+    .nevbar-sec .navbar-det .Employers {
+        margin-top: 40px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-det .btn {
+        font-size: 12px;
+    }
+
+    .Nevbar-start .nevbar-sec .hero-det p {
+        width: 95%;
+        line-height: 25px;
+        font-size: 12px;
+    }
+
+
+    .about-sec .about-start .about-det .about-first h1 {
+        font-size: 40px;
+    }
+
+
+    .about-sec .about-start .about-det .about-first h4 {
+        font-size: 37px;
+    }
+
+
+    .about-sec .about-start .about-det .about-first p {
+        font-size: 12px;
+    }
+
+
+   
+
+    .about-sec .about-start .about-det .about-second p {
+        font-size: 12px;
+    }
+
+
+    .about-sec .about-start .about-det .about-second h1 {
+        font-size: 40px;
+    }
+
+
+    .about-sec .about-start .about-det .about-third h1 {
+        font-size: 40px;
+
+    }
+
+    .about-sec .about-start .about-det .about-third h4 {
+        font-size: 32px;
+    }
+
+
+    .about-sec .about-start .about-det .about-third p {
+        font-size: 12px;
+    }
+
+
+    .about-sec .about-start .about-det {
+        gap: 7px;
+    }
+
+
+    .about-sec .about-start .about-det .about-first {
+        margin-top: 140px;
+    }
+
+
+    .about-sec .about-start .about-det .about-second {
+        margin-top: 140px;
+    }
+
+
+    .about-sec .about-start .about-det .about-third {
+        margin-top: 140px;
+    }
+
+    .employee-sec .employee-det .employee-dep .employee-news h1 {
+        font-size: 50px;
+    }
+
+    .employee-sec .employee-det .employee-dep .employee-news h6 {
+        font-size: 13px;
+    }
+
+    .employee-sec .employee-det .employee-dep .employee-news span {
+        margin-left: 235px;
+        font-size: 12px;
+    }
+
+
+    .employee-sec .employee-det {
+        height: 210px;
+
+    }
+
+
+    .worker-sec .worker-dep .worker-det .worker-img img {
+        width: 345px;
+    }
+
+
+    .worker-sec .worker-dep .worker-det .worker-parts h4 {
+        font-size: 25px;
+    }
+
+
+    .worker-sec .worker-dep .worker-det .worker-parts p {
+        margin-top: 0px;
+        margin-bottom: 18px;
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+
+    .candidate-sec .candidate-part .candidate-det img {
+        margin-left: 85px;
+    }
+
+
+    .last-sec .last-part .last-dep .last-det h5 {
+        font-size: 21px;
+    }
+
+    .work-sec .work-dep .work-chat .work-line {
+        margin-bottom: 60px;
+        text-align: center;
+    }
+
+
+    .work-sec .work-dep .work-chat .work-line-second {
+        margin-top: 100px;
+        text-align: center;
+    }
+
+    .Nevbar-start {
+        width: 100%;
+    }
+
+
+
+
+
+}
+
+
+@media (max-width:576px) {
+    .w-1320 {
+        width: 100%;
+        padding: 0px 15px 0px 15px;
+    }
+
+    .Nevbar-start {
+        width: 635px;
+    }
+
+        .Nevbar-start .nevbar-sec .navbar-det .logo {
+        margin-left: 63px;
+        padding-right: 0px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-det h1 {
+        font-size: 30px;
+        width: 403px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-img img {
+        width: 250px;
+        height: 230px;
+        margin-top: 55px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .hero-det p {
+        width: 95%;
+        line-height: 18px;
+        font-size: 12px;
+    }
+
+
+    .Nevbar-start .nevbar-sec .navbar-det .logo img {
+        width: 100px;
+        margin-top: 35px;
+    }
+
+    .about-sec .about-start .about-det .about-first h4 {
+        font-size: 22px;
+    }
+
+
+    .about-sec .about-start .about-det .about-first {
+        margin-top: 50px;
+    }
+
+
+    .about-sec .about-start .about-det .about-second {
+        margin-top: 50px;
+    }
+
+    .about-sec .about-start .about-det .about-third {
+        margin-top: 50px;
+    }
+
+
+    .about-sec .about-start .about-det .about-second h4 {
+        font-size: 25px;
+
+    }
+
+    .about-sec .about-start .about-det .about-third h4 {
+        font-size: 19px;
+    }
+
+
+        .Nevbar-start .nevbar-sec .navbar-det .worker {
+      display: none;
+    }
+
+
+        .employee-sec .employee-det .employee-dep .employee-news h1 {
+        font-size: 30px;
+    }
+
+
+        .employee-sec .employee-det .employee-dep .employee-news h6 {
+        font-size: 12px;
+    }
+
+
+        .employee-sec .employee-det .employee-dep .employee-news span {
+        margin-left: 144px;
+        font-size: 12px;
+    }
+
+
+        .Nevbar-start .nevbar-sec .navbar-det .Employers
+ {
+        padding-left: 45px;
+    }
+
+
+        .Nevbar-start .nevbar-sec .navbar-det .logo img {
+        margin-top: 20px;
+    }
+
+
+
+    .worker-sec .worker-dep .worker-det{
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        text-align: center;
+     
+    }
+
+
+        .about-sec .about-start .about-det {
+        gap: 0px;
+    }
+
+
+        .worker-sec .worker-dep .worker-det .worker-img img {
+      
+        margin-left: -46px;
+    }
+
+
+        .work-sec .work-dep .work-chat .work-line {
+        width: 100%;
+    }
+
+
+
+        .work-sec .work-dep .work-chat .work-line-second {
+       width: 100%;
+    }
+
+
+    .candidate-sec .candidate-part .candidate-det h5 {
+    font-size: 15px;
+}
+
+
+    .candidate-sec .candidate-part .candidate-det img {
+        width: 25px;
+        margin-left: 60px;
+    }
+
+
+    .candidate-sec .candidate-part {
+    height: 176px;
+}
+
+
+.last-sec .last-part .last-dep .last-det h5
+ {
+        font-size: 15px;
+        margin-top: 65px;
+    }
+
+    .worker-sec .worker-dep .worker-det .worker-img .work-first
+ {
+    margin-left: -42px;
+}
+
+
+
+}
